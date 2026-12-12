@@ -1,0 +1,1236 @@
+{
+  "format": "ion-source-dependency-inventory",
+  "version": 1,
+  "scope": "Pinned source/build inputs, including optional dependencies; not an artifact SBOM or complete license audit.",
+  "manifests": {
+    "build.zig.zon": "1adfa62565687a9033201da3a0585210ced0c2ac8a300e3b6557e65e3717eeab",
+    "pkg/afl++/build.zig.zon": "72054806bf2d77e23f6060d4fc18807a9ec2d1d5aa0dbe37cc139eed8e568181",
+    "pkg/android-ndk/build.zig.zon": "5ffc22cbee45082cb8c14976dd5c6538530d6c28cd24014b9f426c6ccc3e70c0",
+    "pkg/apple-sdk/build.zig.zon": "473c60330a7a4269a4a74575afcba2eb7fbb20592507eb7033e58629c89ab812",
+    "pkg/breakpad/build.zig.zon": "ea0f0b84ffb8e90a233fa996b8d424da4351b2dd00e3508a80bfeef6c7510c46",
+    "pkg/dcimgui/build.zig.zon": "056cece46567b865aa194cfb09fe3d0c07ed7ab52b290e39da84e9f1d30aa5a0",
+    "pkg/fontconfig/build.zig.zon": "9573cbb3b9e8fb9403bc1a40dac3c6cfba65a918dee7efde21cd9b890520d2c9",
+    "pkg/freetype/build.zig.zon": "46ce4eb4a795e07ac2b89fd2a648fa23e651aedf940e28c9c4e57f9e0afce325",
+    "pkg/glslang/build.zig.zon": "e96bca94611b932cb2106d2e4931d945688137049e11e052e36745cbab74ff65",
+    "pkg/gtk4-layer-shell/build.zig.zon": "4266aea96d971139a5582137eaf791a02fb752d06b1eb10d6f08b4e4536b16bb",
+    "pkg/harfbuzz/build.zig.zon": "44a91d0e5b1dde44f39bd5b76ce19ec2edb82160cf4a889f1a6d378c990274a8",
+    "pkg/highway/build.zig.zon": "57103e0424e9ca660756bb2cd0475ca3057e61e7f2d4038aba2a90eae890b932",
+    "pkg/libintl/build.zig.zon": "63c216f3e46c96a41f791f59ab86194acf270d758aec4cc2248e8d604f7e1084",
+    "pkg/libpng/build.zig.zon": "4546494e09ee5459dca7caf363521545d96aaff65d07d84ab22b74ee80a9e4de",
+    "pkg/libxml2/build.zig.zon": "2d9ad897f7942d2ba4079a4d9e724afdb9fb4c73740deed3e78edd3c96cd7703",
+    "pkg/macos/build.zig.zon": "d9d9f1c74b7ddfdd40a4dfa1cf797e95b1e994bb1d21886d9e4535c03ddf5905",
+    "pkg/oniguruma/build.zig.zon": "bc851cd6de7c55484822ee8eb45651885717940bc66c5d1a7a3150f0803f91af",
+    "pkg/opengl/build.zig.zon": "cdbe7f09a1b84e8af5913da6d0c1313f4ea21e8a6bf1f3cd73149d5c60a98991",
+    "pkg/sentry/build.zig.zon": "b886bca5ec8f6cf6bfcc708d73d2916e09b4cf87f9fcc11c67b40693d522707a",
+    "pkg/simdutf/build.zig.zon": "686d11ef1912a877be38cfe3fbf4b1d52c523c3f84c131070b82b142bac45266",
+    "pkg/spirv-cross/build.zig.zon": "d621b343a61d048b9bcdec6c2d55f67adbd769af8056574d56d105f8d1efe97c",
+    "pkg/translate-c/build.zig.zon": "91053187c815e895fb12af0959df4d678274f7a52474d1592ea358b2c912f192",
+    "pkg/wuffs/build.zig.zon": "fc90571cbef7acefb618bfef0cf9e301d8609ecfd229f17cfce8a935be6efa28",
+    "pkg/zlib/build.zig.zon": "ec984b740c5bc72bdb6e4afe45130bd3fe1d5a83eada1c36ece319b48883b69b",
+    "macos/Ghostty.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved": "88794aa357f9f70154480332e282ef52528de0854aaf5c3e142a36df335205c4",
+    "windows/third-party/ssh-dependencies.json": "14f2790b5c1c537b2da67cd3fd3a3b0e0c3897b9ddb8446e3a31781f76dbbec6",
+    "ion-core/scripts/build-webdav.py": "73d7e4f2043b1e62d19b3ef36ddb56d6fe3d77c7c778498b96b56bc44d412924",
+    "extensions/text-highlighter/upstream.lock.json": "5773a43584bc35cc1d5e5d8bdf695b201f5344eeda67b3bb913048358712901e",
+    "windows/Ion.App/packages.win-arm64.lock.json": "cc561b11202808a051cc074d3e740490ac62817cde1c4e12dd381e5c8b5427c4",
+    "windows/Ion.App/packages.win-x64.lock.json": "3ff7e58da587b77d63574a518f81adff4b3e2a59a44a84cc007985e0b5a45e1c",
+    "windows/Ion.SSHHelper/packages.win-arm64.lock.json": "22578ac210946184df2541f28a43da84dfdab056df3fb5817c5d44e6f13650dc",
+    "windows/Ion.SSHHelper/packages.win-x64.lock.json": "2223119e634f2ac9b917495b6bc3307e0b9f12c1ac63cba434aad2d60a1457de",
+    "windows/Ion.Tests/packages.win-arm64.lock.json": "22578ac210946184df2541f28a43da84dfdab056df3fb5817c5d44e6f13650dc",
+    "windows/Ion.Tests/packages.win-x64.lock.json": "2223119e634f2ac9b917495b6bc3307e0b9f12c1ac63cba434aad2d60a1457de",
+    "website/package.json": "58caf412c20fe73e9312047eaa20502f06d87b6fe6d768f1a453ba775e2677a2",
+    "website/pnpm-lock.yaml": "db5552e5d62feb8cfbd5082484754453bd2c3b39181bb695ec0cc6fb88baa366",
+    "flake.lock": "a3e96c782b93644d8588495f9882e73f58711d650e7eedc0738a682651c199c6",
+    "licenses/provenance.json": "cf0efa69edf4ceb7c44de14ac3ab3b72100141a2eaf38b222b691f540d4cc4f5"
+  },
+  "components": [
+    {
+      "ecosystem": "zig",
+      "name": "libxev",
+      "manifest": "build.zig.zon",
+      "url": "https://deps.files.ghostty.org/libxev-819ffa180ca20e31c7eded74e2e1aceb1eab557f.tar.gz",
+      "zig_package_hash": "libxev-0.0.0-86vtc8QQFACz0sVc7U-VDiDIgH-XfBuEY5JpABLjHNpn"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "vaxis",
+      "manifest": "build.zig.zon",
+      "url": "https://deps.files.ghostty.org/vaxis-6fd944a27fb3d6f596e981076381a3131f2448b4.tar.gz",
+      "zig_package_hash": "vaxis-0.6.0-BWNV_MafDAAEzkVUvrW9NFUqnnMUoeHqrs2mecnD6D7w"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "z2d",
+      "manifest": "build.zig.zon",
+      "url": "https://deps.files.ghostty.org/z2d-40af3e84a4e15a9f31d126b3f281f23ce6a3dae5.tar.gz",
+      "zig_package_hash": "z2d-0.13.0-j5P_HgsRFABzZDH54gI35P0OSrg7HFyJwS2bXX5uBdU4"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "zig_objc",
+      "manifest": "build.zig.zon",
+      "url": "https://deps.files.ghostty.org/zig_objc-3352c12a868f8787ab71bf2ca6eab9fcfb635c52.tar.gz",
+      "zig_package_hash": "zig_objc-0.0.0-Ir_Sp_4tAQDXtPi51nW_jD9LOEzBvU9lofwO9Pzi6IB4"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "zig_js",
+      "manifest": "build.zig.zon",
+      "url": "https://deps.files.ghostty.org/zig_js-3c23860e47fdcdc5af805efb7fd0bdac5fd3e9bc.tar.gz",
+      "zig_package_hash": "zig_js-0.0.0-rjCAV7-GAADvMTBL7lPMuvDk7xgS9PCMIZWiOUXLZSlj"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "uucode",
+      "manifest": "build.zig.zon",
+      "url": "https://deps.files.ghostty.org/uucode-ea62149739404a73c202b48a33bf6dd2af4bd9b0.tar.gz",
+      "zig_package_hash": "uucode-0.2.0-ZZjBPoGFVgCiflJNFc6Io8xzC67B6PA5bUkk4LT0kCxg"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "zig_wayland",
+      "manifest": "build.zig.zon",
+      "url": "https://deps.files.ghostty.org/zig_wayland-27dda01712ddf3cb46ebd93380d88b01a7c828f8.tar.gz",
+      "zig_package_hash": "wayland-0.7.0-dev-lQa1klz9AQB87V0pMKMdm8JvyOx32XR9FxcWnw9wh6XZ"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "zf",
+      "manifest": "build.zig.zon",
+      "url": "https://deps.files.ghostty.org/zf-87153bb86b75d21fbac897b738f316d449f5d0c9.tar.gz",
+      "zig_package_hash": "zf-0.11.0-OIRy8XCRAAB6FiMwIrtD6FqlagnFwpI6YyOu7bXeYH5J"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "gobject",
+      "manifest": "build.zig.zon",
+      "url": "https://deps.files.ghostty.org/gobject-2026-10-02-38-1.tar.zst",
+      "zig_package_hash": "gobject-0.3.2-Skun7LuIogBbEh-6WrLeEzMaRCnOMB3eOf__RaPYSMCZ"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "wayland",
+      "manifest": "build.zig.zon",
+      "url": "https://deps.files.ghostty.org/wayland-9cb3d7aa9dc995ffafdbdef7ab86a949d0fb0e7d.tar.gz",
+      "zig_package_hash": "N-V-__8AAKrHGAAs2shYq8UkE6bGcR1QJtLTyOE_lcosMn6t"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "wayland_protocols",
+      "manifest": "build.zig.zon",
+      "url": "https://deps.files.ghostty.org/N-V-__8AAFdWDwA0ktbNUi9pFBHCRN4weXIgIfCrVjfGxqgA.tar.gz",
+      "zig_package_hash": "N-V-__8AAFdWDwA0ktbNUi9pFBHCRN4weXIgIfCrVjfGxqgA"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "plasma_wayland_protocols",
+      "manifest": "build.zig.zon",
+      "url": "https://deps.files.ghostty.org/plasma_wayland_protocols-12207e0851c12acdeee0991e893e0132fc87bb763969a585dc16ecca33e88334c566.tar.gz",
+      "zig_package_hash": "N-V-__8AAKYZBAB-CFHBKs3u4JkeiT4BMvyHu3Y5aaWF3Bbs"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "jetbrains_mono",
+      "manifest": "build.zig.zon",
+      "url": "https://deps.files.ghostty.org/JetBrainsMono-2.304.tar.gz",
+      "zig_package_hash": "N-V-__8AAIC5lwAVPJJzxnCAahSvZTIlG-HhtOvnM1uh-66x"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "nerd_fonts_symbols_only",
+      "manifest": "build.zig.zon",
+      "url": "https://deps.files.ghostty.org/NerdFontsSymbolsOnly-3.4.0.tar.gz",
+      "zig_package_hash": "N-V-__8AAMVLTABmYkLqhZPLXnMl-KyN38R8UVYqGrxqO26s"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "iterm2_themes",
+      "manifest": "build.zig.zon",
+      "url": "https://deps.files.ghostty.org/ghostty-themes-release-20261019-151001-86a776d.tgz",
+      "zig_package_hash": "N-V-__8AAJ3vBQAq1fLMh5J8uWLkeDLS6WAdR2x5KcrmEyz6"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "translate_c",
+      "manifest": "build.zig.zon",
+      "path": "pkg/translate-c"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "dcimgui",
+      "manifest": "build.zig.zon",
+      "path": "pkg/dcimgui"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "fontconfig",
+      "manifest": "build.zig.zon",
+      "path": "pkg/fontconfig"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "freetype",
+      "manifest": "build.zig.zon",
+      "path": "pkg/freetype"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "gtk4_layer_shell",
+      "manifest": "build.zig.zon",
+      "path": "pkg/gtk4-layer-shell"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "harfbuzz",
+      "manifest": "build.zig.zon",
+      "path": "pkg/harfbuzz"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "highway",
+      "manifest": "build.zig.zon",
+      "path": "pkg/highway"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "libintl",
+      "manifest": "build.zig.zon",
+      "path": "pkg/libintl"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "libpng",
+      "manifest": "build.zig.zon",
+      "path": "pkg/libpng"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "macos",
+      "manifest": "build.zig.zon",
+      "path": "pkg/macos"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "oniguruma",
+      "manifest": "build.zig.zon",
+      "path": "pkg/oniguruma"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "opengl",
+      "manifest": "build.zig.zon",
+      "path": "pkg/opengl"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "sentry",
+      "manifest": "build.zig.zon",
+      "path": "pkg/sentry"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "simdutf",
+      "manifest": "build.zig.zon",
+      "path": "pkg/simdutf"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "wuffs",
+      "manifest": "build.zig.zon",
+      "path": "pkg/wuffs"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "zlib",
+      "manifest": "build.zig.zon",
+      "path": "pkg/zlib"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "glslang",
+      "manifest": "build.zig.zon",
+      "path": "pkg/glslang"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "spirv_cross",
+      "manifest": "build.zig.zon",
+      "path": "pkg/spirv-cross"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "apple_sdk",
+      "manifest": "build.zig.zon",
+      "path": "pkg/apple-sdk"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "android_ndk",
+      "manifest": "build.zig.zon",
+      "path": "pkg/android-ndk"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "breakpad",
+      "manifest": "pkg/breakpad/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/breakpad-b99f444ba5f6b98cac261cbb391d8766b34a5918.tar.gz",
+      "zig_package_hash": "N-V-__8AALw2uwF_03u4JRkZwRLc3Y9hakkYV7NKRR9-RIZJ"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "apple_sdk",
+      "manifest": "pkg/breakpad/build.zig.zon",
+      "path": "pkg/apple-sdk"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "bindings",
+      "manifest": "pkg/dcimgui/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/DearBindings_v0.17_ImGui_v1.92.5-docking.tar.gz",
+      "zig_package_hash": "N-V-__8AANT61wB--nJ95Gj_ctmzAtcjloZ__hRqNw5lC1Kr"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "imgui",
+      "manifest": "pkg/dcimgui/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/N-V-__8AAEbOfQBnvcFcCX2W5z7tDaN8vaNZGamEQtNOe0UI.tar.gz",
+      "zig_package_hash": "N-V-__8AAEbOfQBnvcFcCX2W5z7tDaN8vaNZGamEQtNOe0UI"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "apple_sdk",
+      "manifest": "pkg/dcimgui/build.zig.zon",
+      "path": "pkg/apple-sdk"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "freetype",
+      "manifest": "pkg/dcimgui/build.zig.zon",
+      "path": "pkg/freetype"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "translate_c",
+      "manifest": "pkg/dcimgui/build.zig.zon",
+      "path": "pkg/translate-c"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "fontconfig",
+      "manifest": "pkg/fontconfig/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/N-V-__8AAOgqbADacob-q2_DMQlmgaG4xKHRuW-6PJ4oJzMZ.tar.xz",
+      "zig_package_hash": "N-V-__8AAOgqbADacob-q2_DMQlmgaG4xKHRuW-6PJ4oJzMZ"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "freetype",
+      "manifest": "pkg/fontconfig/build.zig.zon",
+      "path": "pkg/freetype"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "libxml2",
+      "manifest": "pkg/fontconfig/build.zig.zon",
+      "path": "pkg/libxml2"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "translate_c",
+      "manifest": "pkg/fontconfig/build.zig.zon",
+      "path": "pkg/translate-c"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "freetype",
+      "manifest": "pkg/freetype/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/freetype-1220b81f6ecfb3fd222f76cf9106fecfa6554ab07ec7fdc4124b9bb063ae2adf969d.tar.gz",
+      "zig_package_hash": "N-V-__8AAKLKpwC4H27Ps_0iL3bPkQb-z6ZVSrB-x_3EEkub"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "apple_sdk",
+      "manifest": "pkg/freetype/build.zig.zon",
+      "path": "pkg/apple-sdk"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "libpng",
+      "manifest": "pkg/freetype/build.zig.zon",
+      "path": "pkg/libpng"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "translate_c",
+      "manifest": "pkg/freetype/build.zig.zon",
+      "path": "pkg/translate-c"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "zlib",
+      "manifest": "pkg/freetype/build.zig.zon",
+      "path": "pkg/zlib"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "glslang",
+      "manifest": "pkg/glslang/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/glslang-12201278a1a05c0ce0b6eb6026c65cd3e9247aa041b1c260324bf29cee559dd23ba1.tar.gz",
+      "zig_package_hash": "N-V-__8AABzkUgISeKGgXAzgtutgJsZc0-kkeqBBscJgMkvy"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "apple_sdk",
+      "manifest": "pkg/glslang/build.zig.zon",
+      "path": "pkg/apple-sdk"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "translate_c",
+      "manifest": "pkg/glslang/build.zig.zon",
+      "path": "pkg/translate-c"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "gtk4_layer_shell",
+      "manifest": "pkg/gtk4-layer-shell/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/gtk4-layer-shell-1.1.0.tar.gz",
+      "zig_package_hash": "N-V-__8AALiNBAA-_0gprYr92CjrMj1I5bqNu0TSJOnjFNSr"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "wayland_protocols",
+      "manifest": "pkg/gtk4-layer-shell/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/wayland-protocols-258d8f88f2c8c25a830c6316f87d23ce1a0f12d9.tar.gz",
+      "zig_package_hash": "N-V-__8AAKw-DAAaV8bOAAGqA0-oD7o-HNIlPFYKRXSPT03S"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "translate_c",
+      "manifest": "pkg/gtk4-layer-shell/build.zig.zon",
+      "path": "pkg/translate-c"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "harfbuzz",
+      "manifest": "pkg/harfbuzz/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/harfbuzz-11.0.0.tar.xz",
+      "zig_package_hash": "N-V-__8AAG02ugUcWec-Ndp-i7JTsJ0dgF8nnJRUInkGLG7G"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "freetype",
+      "manifest": "pkg/harfbuzz/build.zig.zon",
+      "path": "pkg/freetype"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "macos",
+      "manifest": "pkg/harfbuzz/build.zig.zon",
+      "path": "pkg/macos"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "apple_sdk",
+      "manifest": "pkg/harfbuzz/build.zig.zon",
+      "path": "pkg/apple-sdk"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "translate_c",
+      "manifest": "pkg/harfbuzz/build.zig.zon",
+      "path": "pkg/translate-c"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "highway",
+      "manifest": "pkg/highway/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/highway-66486a10623fa0d72fe91260f96c892e41aceb06.tar.gz",
+      "zig_package_hash": "N-V-__8AAGmZhABbsPJLfbqrh6JTHsXhY6qCaLAQyx25e0XE"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "android_ndk",
+      "manifest": "pkg/highway/build.zig.zon",
+      "path": "pkg/android-ndk"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "apple_sdk",
+      "manifest": "pkg/highway/build.zig.zon",
+      "path": "pkg/apple-sdk"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "gettext",
+      "manifest": "pkg/libintl/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/gettext-0.24.tar.gz",
+      "zig_package_hash": "N-V-__8AADcZkgn4cMhTUpIz6mShCKyqqB-NBtf_S2bHaTC-"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "apple_sdk",
+      "manifest": "pkg/libintl/build.zig.zon",
+      "path": "pkg/apple-sdk"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "libpng",
+      "manifest": "pkg/libpng/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/libpng-1220aa013f0c83da3fb64ea6d327f9173fa008d10e28bc9349eac3463457723b1c66.tar.gz",
+      "zig_package_hash": "N-V-__8AAJrvXQCqAT8Mg9o_tk6m0yf5Fz-gCNEOKLyTSerD"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "zlib",
+      "manifest": "pkg/libpng/build.zig.zon",
+      "path": "pkg/zlib"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "apple_sdk",
+      "manifest": "pkg/libpng/build.zig.zon",
+      "path": "pkg/apple-sdk"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "libxml2",
+      "manifest": "pkg/libxml2/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/libxml2-2.11.5.tar.gz",
+      "zig_package_hash": "N-V-__8AAG3RoQEyRC2Vw7Qoro5SYBf62IHn3HjqtNVY6aWK"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "apple_sdk",
+      "manifest": "pkg/macos/build.zig.zon",
+      "path": "pkg/apple-sdk"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "translate_c",
+      "manifest": "pkg/macos/build.zig.zon",
+      "path": "pkg/translate-c"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "oniguruma",
+      "manifest": "pkg/oniguruma/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/oniguruma-1220c15e72eadd0d9085a8af134904d9a0f5dfcbed5f606ad60edc60ebeccd9706bb.tar.gz",
+      "zig_package_hash": "N-V-__8AAHjwMQDBXnLq3Q2QhaivE0kE2aD138vtX2Bq1g7c"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "apple_sdk",
+      "manifest": "pkg/oniguruma/build.zig.zon",
+      "path": "pkg/apple-sdk"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "translate_c",
+      "manifest": "pkg/oniguruma/build.zig.zon",
+      "path": "pkg/translate-c"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "translate_c",
+      "manifest": "pkg/opengl/build.zig.zon",
+      "path": "pkg/translate-c"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "sentry",
+      "manifest": "pkg/sentry/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/sentry-1220446be831adcca918167647c06c7b825849fa3fba5f22da394667974537a9c77e.tar.gz",
+      "zig_package_hash": "N-V-__8AAPlZGwBEa-gxrcypGBZ2R8Bse4JYSfo_ul8i2jlG"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "apple_sdk",
+      "manifest": "pkg/sentry/build.zig.zon",
+      "path": "pkg/apple-sdk"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "breakpad",
+      "manifest": "pkg/sentry/build.zig.zon",
+      "path": "pkg/breakpad"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "translate_c",
+      "manifest": "pkg/sentry/build.zig.zon",
+      "path": "pkg/translate-c"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "apple_sdk",
+      "manifest": "pkg/simdutf/build.zig.zon",
+      "path": "pkg/apple-sdk"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "android_ndk",
+      "manifest": "pkg/simdutf/build.zig.zon",
+      "path": "pkg/android-ndk"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "spirv_cross",
+      "manifest": "pkg/spirv-cross/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/spirv_cross-1220fb3b5586e8be67bc3feb34cbe749cf42a60d628d2953632c2f8141302748c8da.tar.gz",
+      "zig_package_hash": "N-V-__8AANb6pwD7O1WG6L5nvD_rNMvnSc9Cpg1ijSlTYywv"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "apple_sdk",
+      "manifest": "pkg/spirv-cross/build.zig.zon",
+      "path": "pkg/apple-sdk"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "translate_c",
+      "manifest": "pkg/spirv-cross/build.zig.zon",
+      "path": "pkg/translate-c"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "translate_c",
+      "manifest": "pkg/translate-c/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/translate_c-02ff0c523fb92a38939b04d0145c4a9602a74d56.tar.gz",
+      "zig_package_hash": "translate_c-2.0.0-Q_BUWltOBwBYABF84EUL208pIFeUIwbBs29FmVBaafN5"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "apple_sdk",
+      "manifest": "pkg/translate-c/build.zig.zon",
+      "path": "pkg/apple-sdk"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "wuffs",
+      "manifest": "pkg/wuffs/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/wuffs-7411f488fe2e2c205c3d3b3d28638b7356522930.tar.gz",
+      "zig_package_hash": "N-V-__8AAP5JWgCGP_AD0teWpa4krRvE9VPZzvviGdbmN4jI"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "pixels",
+      "manifest": "pkg/wuffs/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/pixels-12207ff340169c7d40c570b4b6a97db614fe47e0d83b5801a932dcd44917424c8806.tar.gz",
+      "zig_package_hash": "N-V-__8AADYiAAB_80AWnH1AxXC0tql9thT-R-DYO1gBqTLc"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "translate_c",
+      "manifest": "pkg/wuffs/build.zig.zon",
+      "path": "pkg/translate-c"
+    },
+    {
+      "ecosystem": "zig",
+      "name": "zlib",
+      "manifest": "pkg/zlib/build.zig.zon",
+      "url": "https://deps.files.ghostty.org/zlib-1220fed0c74e1019b3ee29edae2051788b080cd96e90d56836eea857b0b966742efb.tar.gz",
+      "zig_package_hash": "N-V-__8AAB0eQwD-0MdOEBmz7intriBReIsIDNlukNVoNu6o"
+    },
+    {
+      "ecosystem": "zig-local",
+      "name": "apple_sdk",
+      "manifest": "pkg/zlib/build.zig.zon",
+      "path": "pkg/apple-sdk"
+    },
+    {
+      "ecosystem": "swift",
+      "name": "bigint",
+      "manifest": "macos/Ghostty.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "url": "https://github.com/attaswift/BigInt.git",
+      "revision": "e07e00fa1fd435143a2dcf8b7eec9a7710b2fdfe",
+      "version": "5.7.0"
+    },
+    {
+      "ecosystem": "swift",
+      "name": "citadel",
+      "manifest": "macos/Ghostty.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "url": "https://github.com/orlandos-nl/Citadel",
+      "revision": "ae8562f895de06ccb86fdb1cbb65fd99c8976e12",
+      "version": "0.12.1"
+    },
+    {
+      "ecosystem": "swift",
+      "name": "sparkle",
+      "manifest": "macos/Ghostty.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "url": "https://github.com/sparkle-project/Sparkle",
+      "revision": "ac2def288cbff5cfc7df3ffef6abdf45b72bcb0a",
+      "version": "2.9.6"
+    },
+    {
+      "ecosystem": "swift",
+      "name": "swift-asn1",
+      "manifest": "macos/Ghostty.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "url": "https://github.com/apple/swift-asn1.git",
+      "revision": "3b6410f7dee09eb33cdd26260c5fd47fda19b0e2",
+      "version": "1.7.3"
+    },
+    {
+      "ecosystem": "swift",
+      "name": "swift-atomics",
+      "manifest": "macos/Ghostty.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "url": "https://github.com/apple/swift-atomics.git",
+      "revision": "0442cb5a3f98ab802acb777929fdb446bda11a34",
+      "version": "1.3.1"
+    },
+    {
+      "ecosystem": "swift",
+      "name": "swift-collections",
+      "manifest": "macos/Ghostty.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "url": "https://github.com/apple/swift-collections.git",
+      "revision": "35a1edcb8ebd2bfe251d587f0b69e62af28f508c",
+      "version": "1.7.3"
+    },
+    {
+      "ecosystem": "swift",
+      "name": "swift-crypto",
+      "manifest": "macos/Ghostty.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "url": "https://github.com/apple/swift-crypto.git",
+      "revision": "95ba0316a9b733e92bb6b071255ff46263bbe7dc",
+      "version": "3.15.1"
+    },
+    {
+      "ecosystem": "swift",
+      "name": "swift-log",
+      "manifest": "macos/Ghostty.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "url": "https://github.com/apple/swift-log.git",
+      "revision": "4038b6a4f74a1426f47eb1dd5b4bb5628a15d597",
+      "version": "1.16.1"
+    },
+    {
+      "ecosystem": "swift",
+      "name": "swift-nio",
+      "manifest": "macos/Ghostty.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "url": "https://github.com/apple/swift-nio.git",
+      "revision": "6db9d9abd92ad7399b8a564cafbb87d3507245fa",
+      "version": "2.104.0"
+    },
+    {
+      "ecosystem": "swift",
+      "name": "swift-nio-ssh",
+      "manifest": "macos/Ghostty.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "url": "https://github.com/Wellz26/swift-nio-ssh.git",
+      "revision": "d88989f3d3bb1dfb2a38ce4af598afbf7fc3095c",
+      "version": "0.3.7"
+    },
+    {
+      "ecosystem": "swift",
+      "name": "swift-system",
+      "manifest": "macos/Ghostty.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+      "url": "https://github.com/apple/swift-system.git",
+      "revision": "869129b7bf4ecc57b97d0193ad29690ca2134750",
+      "version": "1.8.1"
+    },
+    {
+      "ecosystem": "native-ssh",
+      "name": "libssh2",
+      "manifest": "windows/third-party/ssh-dependencies.json",
+      "version": "1.11.1",
+      "url": "https://libssh2.org/download/libssh2-1.11.1.tar.gz",
+      "sha256": "d9ec76cbe34db98eec3539fe2c899d26b0c837cb3eb466a56b0f109cabf658f7"
+    },
+    {
+      "ecosystem": "native-ssh",
+      "name": "openssl",
+      "manifest": "windows/third-party/ssh-dependencies.json",
+      "version": "3.5.9",
+      "url": "https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz",
+      "sha256": "603f5602e2eef00d77fbd429d34dcd5822bb301757a1bc9cdb24c670f1eb859a"
+    },
+    {
+      "ecosystem": "native-webdav",
+      "name": "libxml2",
+      "manifest": "ion-core/scripts/build-webdav.py",
+      "version": "2.15.4",
+      "sha256": "98087fd181d9070724f3fbc65c7377db03038eb92bd882374daff44940138821"
+    },
+    {
+      "ecosystem": "optional-highlighter",
+      "name": "SwiftHighlight",
+      "manifest": "extensions/text-highlighter/upstream.lock.json",
+      "repository": "https://github.com/CreatureSurvive/SwiftHighlight",
+      "revision": "6e405acc136ab9ee0f6584d28d73cb62a30ee246",
+      "archive_url": "https://codeload.github.com/CreatureSurvive/SwiftHighlight/tar.gz/6e405acc136ab9ee0f6584d28d73cb62a30ee246",
+      "sha256": "99603b1c06f7f8a4ca251f466652d7d414d1e0e9f8386315af01524cc34f2caf"
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.Windows.SDK.BuildTools",
+      "target": "net10.0-windows10.0.26100",
+      "manifest": "windows/Ion.App/packages.win-arm64.lock.json",
+      "type": "Direct",
+      "requested": "[10.0.26100.4654, )",
+      "resolved": "10.0.26100.4654",
+      "contentHash": "2mgcOlj/t2RfSyyw+pVESfO+Tk1RkfQzto9Vrq42M1lUQIfQEwbi8QLha9GXWIOj+TFzeHIEJckIoF25mgiM8A=="
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.WindowsAppSDK.WinUI",
+      "target": "net10.0-windows10.0.26100",
+      "manifest": "windows/Ion.App/packages.win-arm64.lock.json",
+      "type": "Direct",
+      "requested": "[2.6.4, )",
+      "resolved": "2.6.4",
+      "contentHash": "AyQN+i9GEhwIt9YZA/fQXGZOLluKBfqtfwGCU8t9mbWtyABivaVsKZ7oZLxm1cGxhdlOhnUhZRfBO/1BV4+MUA==",
+      "dependencies": {
+        "Microsoft.Web.WebView2": "1.0.3719.77",
+        "Microsoft.WindowsAppSDK.Base": "2.6.4",
+        "Microsoft.WindowsAppSDK.Foundation": "2.6.4",
+        "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.6.4"
+      }
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.Web.WebView2",
+      "target": "net10.0-windows10.0.26100",
+      "manifest": "windows/Ion.App/packages.win-arm64.lock.json",
+      "type": "Transitive",
+      "resolved": "1.0.3719.77",
+      "contentHash": "t+ucyKw5NTwMjsUrDF6R9Lk40lpcKQD1/HgyGFxl49tdA4h9dKlsj6FYGEmDRpFNfnTpENuTypMcdbrlkqBdDA=="
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.Windows.SDK.BuildTools.MSIX",
+      "target": "net10.0-windows10.0.26100",
+      "manifest": "windows/Ion.App/packages.win-arm64.lock.json",
+      "type": "Transitive",
+      "resolved": "1.7.251221100",
+      "contentHash": "f4aIZJ0NUth2403oxrpR+9rxVzZVI6dabqB21u8ncnk8eJAKCs9m77E4iYAnvP1YwrRe4axz3f8+yUcttNSfEA=="
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.WindowsAppSDK.Base",
+      "target": "net10.0-windows10.0.26100",
+      "manifest": "windows/Ion.App/packages.win-arm64.lock.json",
+      "type": "Transitive",
+      "resolved": "2.6.4",
+      "contentHash": "h9N9+RfWYMYtf0OB7zAIMo/bJhSv3Ea4YhO+y7j6V3TDVldx9hSNj/LkrbfMT9M9o3FojXIowRSb8ArYlNeKvA==",
+      "dependencies": {
+        "Microsoft.Windows.SDK.BuildTools": "10.0.26100.4654",
+        "Microsoft.Windows.SDK.BuildTools.MSIX": "1.7.251221100"
+      }
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.WindowsAppSDK.Foundation",
+      "target": "net10.0-windows10.0.26100",
+      "manifest": "windows/Ion.App/packages.win-arm64.lock.json",
+      "type": "Transitive",
+      "resolved": "2.6.4",
+      "contentHash": "WHioxawiHrIF0QIWsSIq6WpgZ7pR46peJC8ru99NSrtqx3puhsz8UH71sRdLyQ6DMN7D1t38LnHJ6g1f7aKAfw==",
+      "dependencies": {
+        "Microsoft.WindowsAppSDK.Base": "[2.6.4, 3.0.0)",
+        "Microsoft.WindowsAppSDK.InteractiveExperiences": "[2.6.4, 3.0.0)"
+      }
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.WindowsAppSDK.InteractiveExperiences",
+      "target": "net10.0-windows10.0.26100",
+      "manifest": "windows/Ion.App/packages.win-arm64.lock.json",
+      "type": "Transitive",
+      "resolved": "2.6.4",
+      "contentHash": "pKTwHkItGBk6CY1QnByqUoEGaKGyZApzjGzwngZ7oe0rdLTq/viH9vd8g0PXJH1iNPDddwsTyVV91PE319LA7A==",
+      "dependencies": {
+        "Microsoft.WindowsAppSDK.Base": "2.6.4"
+      }
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.Web.WebView2",
+      "target": "net10.0-windows10.0.26100/win-arm64",
+      "manifest": "windows/Ion.App/packages.win-arm64.lock.json",
+      "type": "Transitive",
+      "resolved": "1.0.3719.77",
+      "contentHash": "t+ucyKw5NTwMjsUrDF6R9Lk40lpcKQD1/HgyGFxl49tdA4h9dKlsj6FYGEmDRpFNfnTpENuTypMcdbrlkqBdDA=="
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.WindowsAppSDK.Foundation",
+      "target": "net10.0-windows10.0.26100/win-arm64",
+      "manifest": "windows/Ion.App/packages.win-arm64.lock.json",
+      "type": "Transitive",
+      "resolved": "2.6.4",
+      "contentHash": "WHioxawiHrIF0QIWsSIq6WpgZ7pR46peJC8ru99NSrtqx3puhsz8UH71sRdLyQ6DMN7D1t38LnHJ6g1f7aKAfw==",
+      "dependencies": {
+        "Microsoft.WindowsAppSDK.Base": "[2.6.4, 3.0.0)",
+        "Microsoft.WindowsAppSDK.InteractiveExperiences": "[2.6.4, 3.0.0)"
+      }
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.Windows.SDK.BuildTools",
+      "target": "net10.0-windows10.0.26100",
+      "manifest": "windows/Ion.App/packages.win-x64.lock.json",
+      "type": "Direct",
+      "requested": "[10.0.26100.4654, )",
+      "resolved": "10.0.26100.4654",
+      "contentHash": "2mgcOlj/t2RfSyyw+pVESfO+Tk1RkfQzto9Vrq42M1lUQIfQEwbi8QLha9GXWIOj+TFzeHIEJckIoF25mgiM8A=="
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.WindowsAppSDK.WinUI",
+      "target": "net10.0-windows10.0.26100",
+      "manifest": "windows/Ion.App/packages.win-x64.lock.json",
+      "type": "Direct",
+      "requested": "[2.6.4, )",
+      "resolved": "2.6.4",
+      "contentHash": "AyQN+i9GEhwIt9YZA/fQXGZOLluKBfqtfwGCU8t9mbWtyABivaVsKZ7oZLxm1cGxhdlOhnUhZRfBO/1BV4+MUA==",
+      "dependencies": {
+        "Microsoft.Web.WebView2": "1.0.3719.77",
+        "Microsoft.WindowsAppSDK.Base": "2.6.4",
+        "Microsoft.WindowsAppSDK.Foundation": "2.6.4",
+        "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.6.4"
+      }
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.Web.WebView2",
+      "target": "net10.0-windows10.0.26100",
+      "manifest": "windows/Ion.App/packages.win-x64.lock.json",
+      "type": "Transitive",
+      "resolved": "1.0.3719.77",
+      "contentHash": "t+ucyKw5NTwMjsUrDF6R9Lk40lpcKQD1/HgyGFxl49tdA4h9dKlsj6FYGEmDRpFNfnTpENuTypMcdbrlkqBdDA=="
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.Windows.SDK.BuildTools.MSIX",
+      "target": "net10.0-windows10.0.26100",
+      "manifest": "windows/Ion.App/packages.win-x64.lock.json",
+      "type": "Transitive",
+      "resolved": "1.7.251221100",
+      "contentHash": "f4aIZJ0NUth2403oxrpR+9rxVzZVI6dabqB21u8ncnk8eJAKCs9m77E4iYAnvP1YwrRe4axz3f8+yUcttNSfEA=="
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.WindowsAppSDK.Base",
+      "target": "net10.0-windows10.0.26100",
+      "manifest": "windows/Ion.App/packages.win-x64.lock.json",
+      "type": "Transitive",
+      "resolved": "2.6.4",
+      "contentHash": "h9N9+RfWYMYtf0OB7zAIMo/bJhSv3Ea4YhO+y7j6V3TDVldx9hSNj/LkrbfMT9M9o3FojXIowRSb8ArYlNeKvA==",
+      "dependencies": {
+        "Microsoft.Windows.SDK.BuildTools": "10.0.26100.4654",
+        "Microsoft.Windows.SDK.BuildTools.MSIX": "1.7.251221100"
+      }
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.WindowsAppSDK.Foundation",
+      "target": "net10.0-windows10.0.26100",
+      "manifest": "windows/Ion.App/packages.win-x64.lock.json",
+      "type": "Transitive",
+      "resolved": "2.6.4",
+      "contentHash": "WHioxawiHrIF0QIWsSIq6WpgZ7pR46peJC8ru99NSrtqx3puhsz8UH71sRdLyQ6DMN7D1t38LnHJ6g1f7aKAfw==",
+      "dependencies": {
+        "Microsoft.WindowsAppSDK.Base": "[2.6.4, 3.0.0)",
+        "Microsoft.WindowsAppSDK.InteractiveExperiences": "[2.6.4, 3.0.0)"
+      }
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.WindowsAppSDK.InteractiveExperiences",
+      "target": "net10.0-windows10.0.26100",
+      "manifest": "windows/Ion.App/packages.win-x64.lock.json",
+      "type": "Transitive",
+      "resolved": "2.6.4",
+      "contentHash": "pKTwHkItGBk6CY1QnByqUoEGaKGyZApzjGzwngZ7oe0rdLTq/viH9vd8g0PXJH1iNPDddwsTyVV91PE319LA7A==",
+      "dependencies": {
+        "Microsoft.WindowsAppSDK.Base": "2.6.4"
+      }
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.Web.WebView2",
+      "target": "net10.0-windows10.0.26100/win-x64",
+      "manifest": "windows/Ion.App/packages.win-x64.lock.json",
+      "type": "Transitive",
+      "resolved": "1.0.3719.77",
+      "contentHash": "t+ucyKw5NTwMjsUrDF6R9Lk40lpcKQD1/HgyGFxl49tdA4h9dKlsj6FYGEmDRpFNfnTpENuTypMcdbrlkqBdDA=="
+    },
+    {
+      "ecosystem": "nuget",
+      "name": "Microsoft.WindowsAppSDK.Foundation",
+      "target": "net10.0-windows10.0.26100/win-x64",
+      "manifest": "windows/Ion.App/packages.win-x64.lock.json",
+      "type": "Transitive",
+      "resolved": "2.6.4",
+      "contentHash": "WHioxawiHrIF0QIWsSIq6WpgZ7pR46peJC8ru99NSrtqx3puhsz8UH71sRdLyQ6DMN7D1t38LnHJ6g1f7aKAfw==",
+      "dependencies": {
+        "Microsoft.WindowsAppSDK.Base": "[2.6.4, 3.0.0)",
+        "Microsoft.WindowsAppSDK.InteractiveExperiences": "[2.6.4, 3.0.0)"
+      }
+    }
+  ],
+  "license_snapshots": [
+    {
+      "component": "sparkle",
+      "path": "licenses/sparkle/LICENSE",
+      "source": {
+        "manifest": "macos/Ghostty.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+        "revision": "ac2def288cbff5cfc7df3ffef6abdf45b72bcb0a",
+        "path": "LICENSE"
+      },
+      "sha256": "389a4e4e9a32f059775b13a06e25a591445ba229d2838d26dd3e7c0c45127cfe"
+    },
+    {
+      "component": "libxml2",
+      "path": "licenses/libxml2/Copyright",
+      "source": {
+        "manifest": "ion-core/scripts/build-webdav.py",
+        "version": "2.15.4",
+        "path": "Copyright"
+      },
+      "sha256": "5d4873884a890122a4b9b20ad56ac6f7da1d796a5bfcf04a427970ac96217626"
+    },
+    {
+      "component": "uucode",
+      "path": "licenses/zig/uucode/uucode-ea62149739404a73c202b48a33bf6dd2af4bd9b0/LICENSE.md",
+      "source": {
+        "manifest": "build.zig.zon",
+        "dependency": "uucode",
+        "zig_hash": "uucode-0.2.0-ZZjBPoGFVgCiflJNFc6Io8xzC67B6PA5bUkk4LT0kCxg",
+        "path": "uucode-ea62149739404a73c202b48a33bf6dd2af4bd9b0/LICENSE.md"
+      },
+      "sha256": "312e901e142be2477b4ca859e9311f9e3f80d33372991759b7921c1893605f33"
+    },
+    {
+      "component": "nerd_fonts_symbols_only",
+      "path": "licenses/zig/nerd_fonts_symbols_only/LICENSE",
+      "source": {
+        "manifest": "build.zig.zon",
+        "dependency": "nerd_fonts_symbols_only",
+        "zig_hash": "N-V-__8AAMVLTABmYkLqhZPLXnMl-KyN38R8UVYqGrxqO26s",
+        "path": "LICENSE"
+      },
+      "sha256": "84a7a98c82140fb12c37fe42b93805baa16024cb3e5acc599b7ffe612c55d847"
+    },
+    {
+      "component": "breakpad",
+      "path": "licenses/zig/breakpad/LICENSE",
+      "source": {
+        "manifest": "pkg/breakpad/build.zig.zon",
+        "dependency": "breakpad",
+        "zig_hash": "N-V-__8AALw2uwF_03u4JRkZwRLc3Y9hakkYV7NKRR9-RIZJ",
+        "path": "LICENSE"
+      },
+      "sha256": "69b3d80c19a460e09716910d54d1ada5d800716e2b73751bebac44352590f646"
+    },
+    {
+      "component": "imgui",
+      "path": "licenses/zig/imgui/LICENSE.txt",
+      "source": {
+        "manifest": "pkg/dcimgui/build.zig.zon",
+        "dependency": "imgui",
+        "zig_hash": "N-V-__8AAEbOfQBnvcFcCX2W5z7tDaN8vaNZGamEQtNOe0UI",
+        "path": "LICENSE.txt"
+      },
+      "sha256": "c80c5789748d955c4a650562baa0d750494e2c7128c2ca66aaebe2e3c4e198bf"
+    },
+    {
+      "component": "freetype",
+      "path": "licenses/zig/freetype/LICENSE.TXT",
+      "source": {
+        "manifest": "pkg/freetype/build.zig.zon",
+        "dependency": "freetype",
+        "zig_hash": "N-V-__8AAKLKpwC4H27Ps_0iL3bPkQb-z6ZVSrB-x_3EEkub",
+        "path": "LICENSE.TXT"
+      },
+      "sha256": "2e3bbb7d7c5c396368dd0853a790ec29ce5b8647163dde42a0493fb0d6556b2b"
+    },
+    {
+      "component": "freetype",
+      "path": "licenses/zig/freetype/docs/FTL.TXT",
+      "source": {
+        "manifest": "pkg/freetype/build.zig.zon",
+        "dependency": "freetype",
+        "zig_hash": "N-V-__8AAKLKpwC4H27Ps_0iL3bPkQb-z6ZVSrB-x_3EEkub",
+        "path": "docs/FTL.TXT"
+      },
+      "sha256": "08c135755dd589039470f1fdbb400daaabaaa50d0b366d19cebff4d22986baa1"
+    },
+    {
+      "component": "freetype",
+      "path": "licenses/zig/freetype/docs/GPLv2.TXT",
+      "source": {
+        "manifest": "pkg/freetype/build.zig.zon",
+        "dependency": "freetype",
+        "zig_hash": "N-V-__8AAKLKpwC4H27Ps_0iL3bPkQb-z6ZVSrB-x_3EEkub",
+        "path": "docs/GPLv2.TXT"
+      },
+      "sha256": "c4120c6752c910c299e3bd9cb3a46ff262c268303ca2069b61f92f10a5656c18"
+    },
+    {
+      "component": "glslang",
+      "path": "licenses/zig/glslang/LICENSE.txt",
+      "source": {
+        "manifest": "pkg/glslang/build.zig.zon",
+        "dependency": "glslang",
+        "zig_hash": "N-V-__8AABzkUgISeKGgXAzgtutgJsZc0-kkeqBBscJgMkvy",
+        "path": "LICENSE.txt"
+      },
+      "sha256": "adb783e734e906d1f46db5df29991dbde84bdb0ceab502ac2febb44fe3c2b5f4"
+    },
+    {
+      "component": "harfbuzz",
+      "path": "licenses/zig/harfbuzz/COPYING",
+      "source": {
+        "manifest": "pkg/harfbuzz/build.zig.zon",
+        "dependency": "harfbuzz",
+        "zig_hash": "N-V-__8AAG02ugUcWec-Ndp-i7JTsJ0dgF8nnJRUInkGLG7G",
+        "path": "COPYING"
+      },
+      "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64"
+    },
+    {
+      "component": "highway",
+      "path": "licenses/zig/highway/LICENSE",
+      "source": {
+        "manifest": "pkg/highway/build.zig.zon",
+        "dependency": "highway",
+        "zig_hash": "N-V-__8AAGmZhABbsPJLfbqrh6JTHsXhY6qCaLAQyx25e0XE",
+        "path": "LICENSE"
+      },
+      "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+    },
+    {
+      "component": "highway",
+      "path": "licenses/zig/highway/LICENSE-BSD3",
+      "source": {
+        "manifest": "pkg/highway/build.zig.zon",
+        "dependency": "highway",
+        "zig_hash": "N-V-__8AAGmZhABbsPJLfbqrh6JTHsXhY6qCaLAQyx25e0XE",
+        "path": "LICENSE-BSD3"
+      },
+      "sha256": "d25e82e26acd42ca3ccc9993622631163425b869b9e16284226d534cff6470f2"
+    },
+    {
+      "component": "gettext",
+      "path": "licenses/zig/gettext/gettext-runtime/COPYING",
+      "source": {
+        "manifest": "pkg/libintl/build.zig.zon",
+        "dependency": "gettext",
+        "zig_hash": "N-V-__8AADcZkgn4cMhTUpIz6mShCKyqqB-NBtf_S2bHaTC-",
+        "path": "gettext-runtime/COPYING"
+      },
+      "sha256": "7ef2cdfe58e0c0460657b6598b49af29d4e03c1e41cbaf0e1da1eb8ad74b95d0"
+    },
+    {
+      "component": "gettext",
+      "path": "licenses/zig/gettext/gettext-runtime/intl/COPYING.LIB",
+      "source": {
+        "manifest": "pkg/libintl/build.zig.zon",
+        "dependency": "gettext",
+        "zig_hash": "N-V-__8AADcZkgn4cMhTUpIz6mShCKyqqB-NBtf_S2bHaTC-",
+        "path": "gettext-runtime/intl/COPYING.LIB"
+      },
+      "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+    },
+    {
+      "component": "libpng",
+      "path": "licenses/zig/libpng/LICENSE",
+      "source": {
+        "manifest": "pkg/libpng/build.zig.zon",
+        "dependency": "libpng",
+        "zig_hash": "N-V-__8AAJrvXQCqAT8Mg9o_tk6m0yf5Fz-gCNEOKLyTSerD",
+        "path": "LICENSE"
+      },
+      "sha256": "7317e078e2d3b5d7ba5a6159e650945153262b44b76f6700f8e9edb261c5143e"
+    },
+    {
+      "component": "oniguruma",
+      "path": "licenses/zig/oniguruma/COPYING",
+      "source": {
+        "manifest": "pkg/oniguruma/build.zig.zon",
+        "dependency": "oniguruma",
+        "zig_hash": "N-V-__8AAHjwMQDBXnLq3Q2QhaivE0kE2aD138vtX2Bq1g7c",
+        "path": "COPYING"
+      },
+      "sha256": "70ba5469ea0bab6e18a32d7009068f996503168d27be57747e08da34337ff26f"
+    },
+    {
+      "component": "sentry",
+      "path": "licenses/zig/sentry/LICENSE",
+      "source": {
+        "manifest": "pkg/sentry/build.zig.zon",
+        "dependency": "sentry",
+        "zig_hash": "N-V-__8AAPlZGwBEa-gxrcypGBZ2R8Bse4JYSfo_ul8i2jlG",
+        "path": "LICENSE"
+      },
+      "sha256": "5ef07a3d95f1f779c1597c0fbaecbb7ba242128ff0587ed1e3214c7ac6154523"
+    },
+    {
+      "component": "spirv_cross",
+      "path": "licenses/zig/spirv_cross/LICENSE",
+      "source": {
+        "manifest": "pkg/spirv-cross/build.zig.zon",
+        "dependency": "spirv_cross",
+        "zig_hash": "N-V-__8AANb6pwD7O1WG6L5nvD_rNMvnSc9Cpg1ijSlTYywv",
+        "path": "LICENSE"
+      },
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "component": "translate_c",
+      "path": "licenses/zig/translate_c/translate-c/LICENSE",
+      "source": {
+        "manifest": "pkg/translate-c/build.zig.zon",
+        "dependency": "translate_c",
+        "zig_hash": "translate_c-2.0.0-Q_BUWltOBwBYABF84EUL208pIFeUIwbBs29FmVBaafN5",
+        "path": "translate-c/LICENSE"
+      },
+      "sha256": "5c537d6853e005298a285d508cff9ac7192cea23576c840d485b2b586a7ff177"
+    },
+    {
+      "component": "pixels",
+      "path": "licenses/zig/pixels/LICENSE",
+      "source": {
+        "manifest": "pkg/wuffs/build.zig.zon",
+        "dependency": "pixels",
+        "zig_hash": "N-V-__8AADYiAAB_80AWnH1AxXC0tql9thT-R-DYO1gBqTLc",
+        "path": "LICENSE"
+      },
+      "sha256": "6a1ee543e5282cd9061881edf462e6fdab181f328da71fc2c9a6950a80e94d01"
+    },
+    {
+      "component": "zlib",
+      "path": "licenses/zig/zlib/LICENSE",
+      "source": {
+        "manifest": "pkg/zlib/build.zig.zon",
+        "dependency": "zlib",
+        "zig_hash": "N-V-__8AAB0eQwD-0MdOEBmz7intriBReIsIDNlukNVoNu6o",
+        "path": "LICENSE"
+      },
+      "sha256": "845efc77857d485d91fb3e0b884aaa929368c717ae8186b66fe1ed2495753243"
+    },
+    {
+      "component": "uucode",
+      "path": "licenses/zig/uucode/uucode-ea62149739404a73c202b48a33bf6dd2af4bd9b0/licenses/LICENSE_Bjoern_Hoehrmann",
+      "source": {
+        "manifest": "build.zig.zon",
+        "dependency": "uucode",
+        "zig_hash": "uucode-0.2.0-ZZjBPoGFVgCiflJNFc6Io8xzC67B6PA5bUkk4LT0kCxg",
+        "path": "licenses/LICENSE_Bjoern_Hoehrmann",
+        "url": "https://raw.githubusercontent.com/jacobsandlund/uucode/ea62149739404a73c202b48a33bf6dd2af4bd9b0/licenses/LICENSE_Bjoern_Hoehrmann",
+        "revision": "ea62149739404a73c202b48a33bf6dd2af4bd9b0"
+      },
+      "sha256": "de219cece932aad5a817bf763393d8d149d378a15d2ad5320e3331eac07626dd"
+    },
+    {
+      "component": "uucode",
+      "path": "licenses/zig/uucode/uucode-ea62149739404a73c202b48a33bf6dd2af4bd9b0/licenses/LICENSE_unicode",
+      "source": {
+        "manifest": "build.zig.zon",
+        "dependency": "uucode",
+        "zig_hash": "uucode-0.2.0-ZZjBPoGFVgCiflJNFc6Io8xzC67B6PA5bUkk4LT0kCxg",
+        "path": "licenses/LICENSE_unicode",
+        "url": "https://raw.githubusercontent.com/jacobsandlund/uucode/ea62149739404a73c202b48a33bf6dd2af4bd9b0/licenses/LICENSE_unicode",
+        "revision": "ea62149739404a73c202b48a33bf6dd2af4bd9b0"
+      },
+      "sha256": "1eda5a3b026870c737b22e8bcd4954338612c790db688242e003f41a4fa95175"
+    }
+  ]
+}

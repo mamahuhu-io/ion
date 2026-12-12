@@ -1,0 +1,70 @@
+title = "Ion reviewed source fixtures"
+
+[extend]
+useDefault = true
+
+# Keep every default detection rule. Each exception requires BOTH an exact
+# source path and the complete reviewed noncredential line or multiline parser/test block. New values or
+# locations remain subject to scanning; no directory-wide exemptions apply.
+
+[[rules]]
+id = "generic-api-key"
+
+[[rules.allowlists]]
+description = "Expected keybinding output in an upstream test"
+condition = "AND"
+regexTarget = "line"
+paths = ["(^|/)src/input/Binding\\.zig$"]
+regexes = ["^\\s*\\\\\\\\keybind = chain=close_surface\\s*$"]
+
+[[rules.allowlists]]
+description = "Terminal flag enum assignment"
+condition = "AND"
+regexTarget = "line"
+paths = ["(^|/)src/terminal/snapshot/terminal\\.zig$"]
+regexes = ["^\\s*result\\.flags\\.modify_other_keys_2 = header\\.modify_other_keys_2;\\s*$"]
+
+[[rules.allowlists]]
+description = "Documented fixed public encryption test vector"
+condition = "AND"
+regexTarget = "line"
+paths = ["(^|/)test/macos/ssh-vault-v1-vector\\.json$"]
+regexes = ["^\\s*\"passwordWrap\": \"UFFSU1RVVldYWVpbypTix5GTWOqiwG6iH2MEXXr3KVJLoOUUKT1bDy8jUcj1UQTeZpPf9Jt2ow73VqwD\",\\s*$"]
+
+[[rules.allowlists]]
+description = "Synthetic shell-handshake nonce"
+condition = "AND"
+regexTarget = "line"
+paths = ["(^|/)test/windows/ssh-bridge/auto_directory_shell_checks\\.py$"]
+regexes = ["^\\s*token = '1234567890ABCDEF1234567890ABCDEF'\\s*$"]
+
+[[rules.allowlists]]
+description = "Upstream glyph dictionary key"
+condition = "AND"
+regexTarget = "line"
+paths = ["(^|/)vendor/nerd-fonts/font-patcher\\.py$"]
+regexes = ["^\\s*key = 'GlyphsToScale\\+'\\s*$"]
+
+[[rules]]
+id = "private-key"
+
+[[rules.allowlists]]
+description = "Private-key parser format delimiter only"
+condition = "AND"
+regexTarget = "line"
+paths = ["(^|/)android/platform/src/main/java/io/mamahuhu/ion/platform/PrivateKeyInspector\\.kt$"]
+regexes = ["(?s)^\\s*if \\(begin == \"-----BEGIN OPENSSH PRIVATE KEY-----\"\\) \\{\n                val bytes =\n                    runCatching \\{ VaultCrypto\\.decode\\(lines\\.drop\\(1\\)\\.dropLast\\(1\\)\\.joinToString\\(\"\"\\)\\) \\}\n                        \\.getOrElse \\{ throw IllegalArgumentException\\(\"\u65e0\u6548\u6216\u635f\u574f\u7684 OpenSSH \u79c1\u94a5\"\\) \\}\n                val magic = \"openssh-key-v1\\\\u0000\"\\.toByteArray\\(\\)\n                require\\(\n                    bytes\\.size >= magic\\.size &&\n                        bytes\\.copyOfRange\\(0, magic\\.size\\)\\.contentEquals\\(magic\\)\n                \\) \\{\n                    \"\u65e0\u6548\u6216\u635f\u574f\u7684 OpenSSH \u79c1\u94a5\"\n                \\}\n                val input =\n                    ByteBuffer\\.wrap\\(bytes, magic\\.size, bytes\\.size - magic\\.size\\)\n                        \\.order\\(ByteOrder\\.BIG_ENDIAN\\)\n                fun field\\(from: ByteBuffer = input\\): ByteArray \\{\n                    require\\(from\\.remaining\\(\\) >= 4\\) \\{ \"\u65e0\u6548\u6216\u635f\u574f\u7684 OpenSSH \u79c1\u94a5\" \\}\n                    val size = from\\.int\n                    require\\(size >= 0 && size <= from\\.remaining\\(\\)\\) \\{ \"\u65e0\u6548\u6216\u635f\u574f\u7684 OpenSSH \u79c1\u94a5\" \\}\n                    return ByteArray\\(size\\)\\.also\\(from::get\\)\n                \\}\n                val cipher = field\\(\\)\\.toString\\(Charsets\\.UTF_8\\)\n                val kdf = field\\(\\)\\.toString\\(Charsets\\.UTF_8\\)\n                val options = field\\(\\)\n                require\\(input\\.remaining\\(\\) >= 4 && input\\.int == 1\\) \\{ \"\u4ec5\u652f\u6301\u5305\u542b\u4e00\u4e2a\u5bc6\u94a5\u7684 OpenSSH \u6587\u4ef6\" \\}\n                val public = ByteBuffer\\.wrap\\(field\\(\\)\\)\\.order\\(ByteOrder\\.BIG_ENDIAN\\)\n                val algorithm = field\\(public\\)\\.toString\\(Charsets\\.UTF_8\\)\n                require\\(\n                    algorithm in\n                        setOf\\(\n                            \"ssh-ed25519\",\n                            \"ssh-rsa\",\n                            \"ecdsa-sha2-nistp256\",\n                            \"ecdsa-sha2-nistp384\",\n                            \"ecdsa-sha2-nistp521\",\n                        \\)\n                \\) \\{\n                    \"\u6b64\u79c1\u94a5\u7b97\u6cd5\u6682\u4e0d\u652f\u6301\"\n                \\}\n                require\\(field\\(\\)\\.size >= 8 && !input\\.hasRemaining\\(\\)\\) \\{ \"\u65e0\u6548\u6216\u635f\u574f\u7684 OpenSSH \u79c1\u94a5\" \\}\n                if \\(cipher == \"none\"\\) require\\(kdf == \"none\" && options\\.isEmpty\\(\\)\\) \\{ \"\u79c1\u94a5\u52a0\u5bc6\u53c2\u6570\u65e0\u6548\" \\}\n                else \\{\n                    require\\(cipher in setOf\\(\"aes128-ctr\", \"aes256-ctr\"\\) && kdf == \"bcrypt\"\\) \\{\n                        \"\u8bf7\u4f7f\u7528 OpenSSH AES-CTR \u52a0\u5bc6\u79c1\u94a5\"\n                    \\}\n                    val params = ByteBuffer\\.wrap\\(options\\)\\.order\\(ByteOrder\\.BIG_ENDIAN\\)\n                    require\\(\n                        field\\(params\\)\\.size in 1\\.\\.1024 &&\n                            params\\.remaining\\(\\) == 4 &&\n                            params\\.int in 1\\.\\.1024\n                    \\) \\{\n                        \"\u79c1\u94a5\u52a0\u5bc6\u53c2\u6570\u8d85\u51fa\u652f\u6301\u8303\u56f4\"\n                    \\}\n                \\}\n                Info\\(cipher != \"none\", algorithm\\)\n            \\} else \\{\n                require\\(\n                    begin in\n                        setOf\\(\n                            \"-----BEGIN RSA PRIVATE KEY-----\",\\s*$"]
+
+[[rules.allowlists]]
+description = "Private-key parser format delimiter only"
+condition = "AND"
+regexTarget = "line"
+paths = ["(^|/)android/platform/src/main/java/io/mamahuhu/ion/platform/PrivateKeyInspector\\.kt$"]
+regexes = ["(?s)^\\s*\"-----BEGIN EC PRIVATE KEY-----\",\n                            \"-----BEGIN PRIVATE KEY-----\",\n                            \"-----BEGIN ENCRYPTED PRIVATE KEY-----\",\\s*$"]
+
+[[rules.allowlists]]
+description = "Intentionally malformed private-key input in an isolated test"
+condition = "AND"
+regexTarget = "line"
+paths = ["(^|/)test/macos/ios-private-key-format-tests\\.swift$"]
+regexes = ["(?s)^\\s*Data\\(\"-----BEGIN OPENSSH PRIVATE KEY-----\\\\nAAAA\\\\n-----END OPENSSH PRIVATE KEY-----\"\\.utf8\\),\n        authentication: \"ed25519\"\\)\n    \\}\n    try reject \\{\n      _ = try MobilePrivateKey\\.read\\(\n        from: root\\.appendingPathComponent\\(\"client\"\\), authentication: \"rsa\"\\)\n    \\}\n    try reject \\{\n      _ = try MobilePrivateKey\\.read\\(\n        from: root\\.appendingPathComponent\\(\"nonexistent-key\"\\), authentication: \"ed25519\"\\)\n    \\}\n    let corrupted = Data\\(\"openssh-key-v1\\\\0\"\\.utf8\\) \\+ Data\\(\\[255, 255, 255, 255\\]\\)\n    let text =\n      \"-----BEGIN OPENSSH PRIVATE KEY-----\\\\n\" \\+ corrupted\\.base64EncodedString\\(\\)\\s*$"]
